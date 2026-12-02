@@ -7,18 +7,17 @@ Requires Python 3.9 or newer (tested on 3.9 and 3.13).
 
 ## Run it (one command)
 
-```bash
+
 make run
-```
+
 
 This creates a virtualenv, installs dependencies and starts the API on <http://127.0.0.1:8000>
 (interactive docs at <http://127.0.0.1:8000/docs>). Data is stored in `wallet.db` and survives restarts.
 
 ## Test it (one command)
 
-```bash
-make test
-```
+
+
 
 <details>
 <summary>No <code>make</code>? Plain commands</summary>
@@ -116,4 +115,6 @@ tests/           pytest suite (50 tests)
 * Balance reads also take SQLite's write lock (simplicity over read throughput); a client/server database
   with row locks would remove that.
 * Under extreme write contention (> 10 s waiting for the lock) a request fails with a 500 rather than a 503.
+# wallet-API
+
 # wallet-API
