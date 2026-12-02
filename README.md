@@ -116,3 +116,4 @@ tests/           pytest suite (50 tests)
 * Balance reads also take SQLite's write lock (simplicity over read throughput); a client/server database
   with row locks would remove that.
 * Under extreme write contention (> 10 s waiting for the lock) a request fails with a 500 rather than a 503.
+# wallet-API
